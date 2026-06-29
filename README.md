@@ -17,6 +17,7 @@ Last updated: 06/29/2026
 1. You Never Know
 1. Stay or Leave
 1. Dodo
+1. Captain
 1. Seek Up
 1. Dreaming Tree
 1. #41
@@ -39,6 +40,15 @@ Last updated: 06/29/2026
 1. Hello Again
 1. Halloween
 1. Ants Marching
+1. What You Are
 1. Best of What's Around
+1. Fool To Think
+1. Why I Am
 1. So Much To Say
 1. Too Much
+1. You Might Die Trying
+1. What Would You Say
+1. Crash
+1. You and Me
+1. Lover Lay Down
+1. Steady As We Go
